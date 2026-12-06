@@ -6,6 +6,31 @@ Meta & YTU Startup House Student Hackathon 2026 · **A4: Martech & AI Tools**
 
 Üretim hattı için kritik bir rulman tükenmeden önce Pusula stok riskini gösterir. Ekip alım ihtiyacını tanımlar, yetkili tedarikçilerden teklif toplar ve fiyatı, stoğu, termini ve vadeyi birlikte değerlendirir. Ajan bilgi toplar. Ticari karar ekibin elinde kalır.
 
+## Hızlı başlangıç · Jüri demosu
+
+Jüri demosu örnek verilerle çalışır. Kurulum için Git ve [Node.js 24](https://nodejs.org/) yeterli.
+
+```bash
+git clone https://github.com/erenayd58/pusula.git
+cd pusula/frontend
+npm ci
+```
+
+**Windows PowerShell**
+
+```powershell
+$env:INDUSTRIAL_DATA_MODE = 'mock'
+npm run dev -- --hostname 127.0.0.1 --port 3200
+```
+
+**macOS / Linux**
+
+```bash
+INDUSTRIAL_DATA_MODE=mock npm run dev -- --hostname 127.0.0.1 --port 3200
+```
+
+Sunucu hazır olduğunda [Sabah Brifingi’ni aç](http://127.0.0.1:3200/industrial/briefing). PostgreSQL ve model bağlantısıyla çalışmak için [canlı kurulum adımlarına](#canlı-sürümü-kur) geç.
+
 | Canlı çalışma alanı | Jüri demosu |
 | --- | --- |
 | ![PostgreSQL’e bağlı canlı Pusula brifingi](docs/screenshots/live-briefing.jpg) | ![Tarayıcıda çalışan Pusula tedarik senaryosu](docs/screenshots/demo-sourcing.jpg) |
